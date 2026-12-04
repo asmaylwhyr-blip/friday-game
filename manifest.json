@@ -1,0 +1,21 @@
+{
+  "name": "لعبة الجمعة",
+  "short_name": "لعبة الجمعة",
+  "description": "لعبة الجمعة",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "fullscreen",
+  "orientation": "any",
+  "background_color": "#15142b",
+  "theme_color": "#15142b",
+  "icons": [
+    {
+      "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA1MTIgNTEyIj4KPGRlZnM+PGxpbmVhckdyYWRpZW50IGlkPSJiIiB4MT0iMCIgeTE9IjAiIHgyPSIwIiB5Mj0iMSI+PHN0b3Agb2Zmc2V0PSIwIiBzdG9wLWNvbG9yPSIjMmEyNjUwIi8+PHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjMGQwYzFmIi8+PC9saW5lYXJHcmFkaWVudD48L2RlZnM+CjxyZWN0IHdpZHRoPSI1MTIiIGhlaWdodD0iNTEyIiBmaWxsPSJ1cmwoI2IpIi8+CjxnIGZpbGw9IiNmZmYiIG9wYWNpdHk9Ii44NSI+PGNpcmNsZSBjeD0iMTAwIiBjeT0iMTEwIiByPSI1Ii8+PGNpcmNsZSBjeD0iNDIwIiBjeT0iOTAiIHI9IjQiLz48Y2lyY2xlIGN4PSI0NDAiIGN5PSIzMDAiIHI9IjUiLz48Y2lyY2xlIGN4PSI4MCIgY3k9IjMzMCIgcj0iNCIvPjxjaXJjbGUgY3g9IjMwMCIgY3k9IjcwIiByPSIzIi8+PC9nPgo8cGF0aCBkPSJNMzAwIDkwIEExNzAgMTcwIDAgMSAwIDMwMCA0MjIgQTEzNSAxMzUgMCAxIDEgMzAwIDkwIFoiIGZpbGw9IiNmZmQ1NGEiLz4KPHBvbHlnb24gcG9pbnRzPSIzNjAsMTcwIDM3NCwyMDggNDE0LDIwOCAzODIsMjMyIDM5NCwyNzAgMzYwLDI0NyAzMjYsMjcwIDMzOCwyMzIgMzA2LDIwOCAzNDYsMjA4IiBmaWxsPSIjZmZkNTRhIiB0cmFuc2Zvcm09InRyYW5zbGF0ZSgxMCAyMCkiLz4KPC9zdmc+Cg==",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
